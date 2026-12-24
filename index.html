@@ -6638,13 +6638,33 @@ body.locked-out .bottomnav{opacity:1}body.locked-out .navbtn{opacity:.45}
 /* tat vuot xuong de tai lai trang (mat phien dang nhap) */
 html,body{overscroll-behavior-y:contain}
 </style>
+<style id="topbar-narrow">
+/* man hep: ten nha tro va cum nut moi phan mot hang */
+@media (max-width:699px){
+  .topbar{flex-wrap:wrap}
+  .topbar .top-left{flex:1 1 100%}
+  .topbar .tbtns{flex:1 1 100%}
+}
+</style>
+<style id="tbtns-right">
+/* cum nut tren cung luon nam ben phai, ca tren dien thoai */
+.topbar .tbtns{justify-content:flex-end}
+</style>
+<style id="tabs-full-row">
+/* dien thoai: nut Nap Du Lieu nam hang rieng ben phai, 4 tab du ca hang */
+@media (max-width:480px){
+  .filter-bar{flex-wrap:wrap}
+  .filter-bar .data-pop{order:-1;margin-left:auto}
+  .filter-bar .tabs{flex:1 1 100%}
+}
+</style>
 <style id="banner-clock">
 .brand-banner .clock-mini{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:2;height:auto;gap:10px;padding:6px 16px;line-height:1.2;background:#fff;border:2px solid #d4af37;border-radius:12px;box-shadow:0 6px 16px -6px rgba(0,0,0,.55)}
 .brand-banner .clock-mini svg{width:20px;height:20px;color:#9a6a00}
 .brand-banner .clock-mini-txt{flex-direction:row;align-items:center;gap:10px}
 .brand-banner .clock-mini-txt .cm-date{display:inline;font-size:.85rem;color:#0b1f4d}
 .brand-banner .clock-mini-txt .cm-time{font-size:1.1rem;color:#c01c1c}
-@media (max-width:560px){
+@media (max-width:699px){
   .brand-banner{display:flex;flex-direction:column}
   .brand-banner .clock-mini{position:static;order:-1;transform:none;align-self:center;margin:5px 0;gap:6px;padding:3px 9px;border-width:1.5px;border-radius:9px}
   .brand-banner .clock-mini svg{width:13px;height:13px}
