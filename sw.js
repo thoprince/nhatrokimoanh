@@ -1,5 +1,5 @@
 /* Mỗi lần cập nhật index.html: tăng số VERSION để máy đã cài nhận bản mới */
-const VERSION = 'kimoanh-app-v10';
+const VERSION = 'kimoanh-app-v11';
 const CORE = ['./', './index.html', './manifest.webmanifest'];
 const ICONS = ['./kimoanh-192.png', './kimoanh-512.png', './kimoanh-maskable-192.png', './kimoanh-maskable-512.png'];
 const LIBS = [
